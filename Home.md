@@ -33,13 +33,20 @@ Carpet <contains prefix > Car < But cannot Find Suffix > Pet <
 
 ## Common functions are ;
 
-_**Find Prefix; **_
-_**Find Suffix;**_
-_**Count Nodes;**_
-_**Deepest Node;**_
+_**Find Prefix **_
+
+_**Find Suffix *_
+
+_**Count Nodes **_
+
+_**Deepest Node **_
+
 _**Add(by character) > As Single / Iteratively**_
+
 _**Add(by Word) > As Single / Iteratively**_
+
 _**Add(by Sentence) > As Single / Iteratively**_
+
 
 
 
