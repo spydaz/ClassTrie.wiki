@@ -12,7 +12,7 @@ _ Currently Tries are used for Storing "Characters" within a String... Although 
 
 This offering Attempts to cater for all paradigms ; Noticeably the differences are only measured by the Insertion / Search / Deletion Process. 
 
-**### For advanced Search capabilities data can be added iteratively. **
+**### For advanced Search capabilities data can be added iteratively. ###**
 For a single word of Three letters (3 insertions)
 Cat > at > T 
 
